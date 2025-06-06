@@ -1,8 +1,7 @@
-# 2 - Compilar e rodar o driver mínimo no notebook
+
 
 Nesta tarefa utilizamos os arquivos presentes na pasta `smartlamp-kernel-module`, em especial o arquivo `probe.c` que representa o driver mínimo a ser compilado e testado.
 
----
 
 ## 🧰 Etapas realizadas
 
