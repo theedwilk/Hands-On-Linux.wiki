@@ -1,7 +1,5 @@
 Welcome to the Hands-On-Linux wiki!
 
-1 - Montagem do Protótipo 
-
 Neste utilizamos os seguintes materiais: 
     1 ESP32
     1 LED vermelho
