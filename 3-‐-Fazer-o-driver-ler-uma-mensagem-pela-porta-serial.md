@@ -1,10 +1,9 @@
 # 🧩 Descrição da Implementação
 
  O objetivo desta tarefa foi implementar a função usb_read_serial() no arquivo serial.c, permitindo que o driver se comunique com o dispositivo SmartLamp via USB Serial e leia o valor atual do sensor de luminosidade (LDR).
+      A função usb_read_serial() utiliza a chamada: usb_bulk_msg( )
 
-## A função usb_read_serial() utiliza a chamada: usb_bulk_msg( )
-
-Essa função realiza a leitura da resposta enviada pelo firmware no formato: RES GET_LDR X
+ Essa função realiza a leitura da resposta enviada pelo firmware no formato: RES GET_LDR X
 
 O processo de implementação consistiu em: 
 * Utilizar usb_bulk_msg() para preencher o buffer usb_in_buffer com a resposta do dispositivo.
@@ -34,7 +33,10 @@ Durante o desenvolvimento, encontramos diversas dificuldades ao lidar com buffer
 # ✅ Contribuições
 
 **Amon**:  Implementou a função usb_read_serial() e a lógica principal de leitura.
+
 **Alex**: Criou o vetor auxiliar para armazenar os bytes da resposta.
+
 **Stella**: Identificou o erro na lógica da função while, que estava dificultando a leitura correta.
-**Helmut**: Auxiliou na construção e manipulação do vetor para montagem da resposta.
+
+**Hellmut**: Auxiliou na construção e manipulação do vetor para montagem da resposta.
 
