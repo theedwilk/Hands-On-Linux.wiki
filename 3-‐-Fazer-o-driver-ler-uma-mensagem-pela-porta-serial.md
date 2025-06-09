@@ -1,4 +1,4 @@
-🧩#  Descrição da Implementação
+# 🧩 Descrição da Implementação
 
  O objetivo desta tarefa foi implementar a função usb_read_serial() no arquivo serial.c, permitindo que o driver se comunique com o dispositivo SmartLamp via USB Serial e leia o valor atual do sensor de luminosidade (LDR).
 
@@ -19,8 +19,8 @@ Comandos Utilizados
 * sudo dmesg: Exibe mensagens do kernel, incluindo logs gerados pelo driver com printk(), útil para verificar a resposta do SmartLamp.
 
 
-⚠️ Dificuldades
-# Durante o desenvolvimento, encontramos diversas dificuldades ao lidar com buffers e strings no espaço do kernel:
+# ⚠️ Dificuldades
+Durante o desenvolvimento, encontramos diversas dificuldades ao lidar com buffers e strings no espaço do kernel:
 
 * O buffer usb_in_buffer é um ponteiro bruto (raw pointer), o que exigiu atenção especial na leitura e interpretação dos dados.
 * A função while usada para processar os bytes da resposta precisou de ajustes para retornar uma string completa.
@@ -31,7 +31,7 @@ Comandos Utilizados
 
 
 
-✅ Contribuições
+# ✅ Contribuições
 
 **Amon**:  Implementou a função usb_read_serial() e a lógica principal de leitura.
 **Alex**: Criou o vetor auxiliar para armazenar os bytes da resposta.
