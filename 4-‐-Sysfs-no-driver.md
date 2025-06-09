@@ -84,7 +84,7 @@ static struct kobj_attribute ldr_attribute = __ATTR(ldr, S_IRUGO | S_IWUSR, attr
 
 ---
 
-### 👥 **Integrantes e Contribuições**
+### 4. **Integrantes e Contribuições**
 
 * **Julio Cesar**
 
