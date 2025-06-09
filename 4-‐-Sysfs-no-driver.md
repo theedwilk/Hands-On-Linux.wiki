@@ -6,6 +6,8 @@ O `sysfs` é um sistema de arquivos virtual no Linux que permite que o kernel ex
 
 ### 2. Descreva os atributos da struct kobj_attribute
 
+É uma struct usada para criar arquivos no sysfs (como /sys/kernel/smartlamp/led) e definir o que acontece quando eles são lidos ou escritos.
+
 ---
 
 ### `struct kobj_attribute` tem 3 campos:
